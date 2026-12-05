@@ -1,22 +1,31 @@
 <h1 align="center">Hi 👋, I'm Tleavr</h1>
-<h3 align="center">C++ Developer | Game Dev | CS Student</h3>
+<h3 align="center">Software Engineering Student | Fortnite Map Designer | UEFN & Verse</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=435&lines=C%2B%2B+Developer;Game+Developer;Always+Learning" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=Designing+Complete+Fortnite+Experiences;2+Years+with+UEFN+%26+Verse;Learning+C%2B%2B+Step+by+Step" alt="Typing SVG" />
 </p>
 
 ---
 
 ### 🚀 About Me
-- 🎓 Computer science student
-- 🎮 I build games and tools with C++, Qt and Raylib
-- 🌱 Currently learning: Data Structures & Algorithms
-- 🎯 Goal: build bigger projects and keep improving
+- 🎓 **Software Engineering student**
+- 🎮 **2 years of experience with UEFN**, building Fortnite islands and learning Verse along the way
+- 🗺️ My real strength is **designing complete game experiences**: game loops, hubs, player flow, progression and rewards
+- 💻 I write **Verse** at a basic level for custom gameplay logic
+- 📚 I have **light C++ fundamentals** from university coursework and I'm still learning
+- 🎯 Goal: combine software engineering with game design to build complete games
+
+### 🎯 What I Do
+- Design full Fortnite maps from idea to playable experience
+- Plan game modes, hubs, and multiple game types (solo, duo, squad)
+- Build economy, shop, and reward systems
+- Turn ideas into polished, fun player experiences
 
 ### 🛠️ Tech Stack
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-![Qt](https://img.shields.io/badge/Qt-41CD52?style=for-the-badge&logo=qt&logoColor=white)
+![UEFN](https://img.shields.io/badge/UEFN-313131?style=for-the-badge&logo=unrealengine&logoColor=white)
+![Fortnite](https://img.shields.io/badge/Fortnite_Creative-7B2FF7?style=for-the-badge&logo=fortnite&logoColor=white)
+![Verse](https://img.shields.io/badge/Verse-basic-00B4D8?style=for-the-badge)
+![C++](https://img.shields.io/badge/C++-basics-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white)
 
