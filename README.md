@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Tleavr</h1>
-<h3 align="center">Software Engineering Student | Student of Life</h3>
+<h3 align="center">Student of Life</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Like+a+child%2C+learning+something+new+every+day;Software+Engineering+Student;UEFN+maps+Design" alt="Typing SVG" />
