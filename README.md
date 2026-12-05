@@ -2,10 +2,11 @@
 <h3 align="center">Software Engineering Student | Student of Life</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=550&lines=Student+of+Life;Learning+Something+New+Every+Day;Building+a+Name+One+Step+at+a+Time" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Like+a+child%2C+learning+something+new+every+day;Software+Engineering+Student;Student+of+Life" alt="Typing SVG" />
 </p>
 
-<p align="center"><i>"Ancora imparo" — "I am still learning."</i></p>
+<p align="center"><i>Like a child, learning something new every day.</i></p>
+<p align="center"><i>كطفلٍ يتعلم شيئاً جديداً كل يوم</i></p>
 
 ---
 
