@@ -2,7 +2,7 @@
 <h3 align="center">Software Engineering Student | Student of Life</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Like+a+child%2C+learning+something+new+every+day;Software+Engineering+Student;Student+of+Life" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Like+a+child%2C+learning+something+new+every+day;Software+Engineering+Student;UEFN+maps+Design" alt="Typing SVG" />
 </p>
 
 
@@ -16,9 +16,12 @@
 - 🎯 My goal is simple: keep learning, keep building, and make my name in this world
 
 ### 🧭 My Journey So Far
-- 🎮 About 2 years of working with **UEFN**, spending most of that time making complete game experiences for Fortnite islands, from the hub and game modes to the shop and rewards
-- 💻 Learning **Verse** along the way, still at a basic level
-- 📚 Light **C++** fundamentals from my university courses
+- 🎓 **Software Engineering student**
+- 🎮 **2 years of experience with UEFN**, building Fortnite islands and learning Verse along the way
+- 🗺️ My real strength is **designing complete game experiences**: game loops, hubs, player flow, progression and rewards
+- 💻 I write **Verse** at a basic level for custom gameplay logic
+- 📚 I have **light C++ fundamentals** from university coursework and I'm still learning
+- 🎯 Goal: combine software engineering with game design to build complete games
 - 🔁 Still learning, still making mistakes, still improving
 
 ### 🛠️ Tools I Use
